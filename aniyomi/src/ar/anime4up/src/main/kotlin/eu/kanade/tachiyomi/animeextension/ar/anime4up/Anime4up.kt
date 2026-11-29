@@ -100,7 +100,8 @@ class Anime4up : AnimeHttpSource() {
 
     // shortcut: only the site's own HLS servers (anime4up1/2); megamax, ok.ru, dood… need extractors this repo doesn't have yet.
     override suspend fun getHosterList(episode: SEpisode): List<Hoster> {
-        val url = baseUrl + episode.url
+        // Aniyomi stores the path decoded (Arabic letters); re-encode it, since it also goes into the Referer header.
+        val url = (baseUrl + episode.url).toHttpUrl().toString()
         val html = text(url)
         val episodeId = Regex("""const episodeId = (\d+)""").find(html)?.groupValues?.get(1) ?: return emptyList()
         return Jsoup.parse(html, url).select("#episode-servers li[data-watch]").mapNotNull { li ->
