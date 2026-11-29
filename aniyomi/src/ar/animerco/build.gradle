@@ -1,0 +1,6 @@
+ext {
+    extName = 'Animerco'
+    extVersionCode = 1
+}
+
+apply from: "$rootDir/common.gradle"
