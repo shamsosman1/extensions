@@ -1,5 +1,7 @@
 package eu.kanade.tachiyomi.animeextension.ar.animeblkom
 
+import android.app.Application
+import android.webkit.WebSettings
 import eu.kanade.tachiyomi.animesource.model.AnimeFilterList
 import eu.kanade.tachiyomi.animesource.model.AnimesPage
 import eu.kanade.tachiyomi.animesource.model.Hoster
@@ -13,6 +15,8 @@ import okhttp3.HttpUrl.Companion.toHttpUrl
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
+import uy.kohesive.injekt.Injekt
+import uy.kohesive.injekt.api.get
 
 // Same selectors as cloudstream/AnimeBlkom (pages saved 2026-11-29).
 // Cloudflare: the app's default client already solves the challenge in a WebView.
@@ -22,6 +26,12 @@ class AnimeBlkom : AnimeHttpSource() {
     override val lang = "ar"
     override val supportsLatest = true
     override val supportsRelatedAnime = false
+
+    // Cloudflare's managed challenge loops forever when the User-Agent claims a different Chrome than the
+    // WebView engine (Aniyomi's default UA is a fixed older Chrome). Use this phone's real WebView UA, so
+    // "Open in WebView" can pass the check and our requests reuse its cookie with the same identity.
+    override fun headersBuilder() = super.headersBuilder()
+        .set("User-Agent", WebSettings.getDefaultUserAgent(Injekt.get<Application>()))
 
     private suspend fun doc(url: String, referer: String = baseUrl): Document {
         val headers = headersBuilder().set("Referer", referer).build()
