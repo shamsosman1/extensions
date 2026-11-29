@@ -1,6 +1,7 @@
 package com.animeblkom
 
 import com.lagradost.cloudstream3.*
+import common.CfWeb
 import com.lagradost.cloudstream3.utils.*
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
@@ -15,10 +16,10 @@ class AnimeBlkom : MainAPI() {
     override val hasMainPage = true
     override val supportedTypes = setOf(TvType.Anime, TvType.AnimeMovie, TvType.OVA)
 
-    // animeblkom.com is behind a Cloudflare managed challenge, so its pages go through BlkomWeb.
+    // animeblkom.com is behind a Cloudflare managed challenge, so its pages go through CfWeb.
     // The video host (bkvideo.site) isn't, so plain HTTP is fine there.
     private suspend fun doc(url: String, referer: String = mainUrl): Document =
-        if ("animeblkom.com" in url) Jsoup.parse(BlkomWeb.get(url, mainUrl), url)
+        if ("animeblkom.com" in url) Jsoup.parse(CfWeb.get(url, mainUrl), url)
         else app.get(url, referer = referer).document
 
     private fun typeOf(url: String) = when {
@@ -49,7 +50,7 @@ class AnimeBlkom : MainAPI() {
             val title = el.selectFirst(".name")?.text() ?: return@mapNotNull null
             newAnimeSearchResponse(title, fixUrl(href), TvType.Anime) {
                 posterUrl = el.poster()
-                posterHeaders = BlkomWeb.headers(mainUrl)
+                posterHeaders = CfWeb.headers(mainUrl)
             }
         }.distinctBy { it.url }
         return newHomePageResponse(request.name, items, hasNext = false)
@@ -61,7 +62,7 @@ class AnimeBlkom : MainAPI() {
             val href = fixUrl(a.attr("href"))
             newAnimeSearchResponse(a.text(), href, typeOf(href)) {
                 posterUrl = el.poster()
-                posterHeaders = BlkomWeb.headers(mainUrl)
+                posterHeaders = CfWeb.headers(mainUrl)
             }
         }
 
@@ -85,7 +86,7 @@ class AnimeBlkom : MainAPI() {
 
         return newAnimeLoadResponse(title, animeUrl, typeOf(animeUrl)) {
             posterUrl = info.selectFirst(".poster")?.poster()
-            posterHeaders = BlkomWeb.headers(mainUrl)
+            posterHeaders = CfWeb.headers(mainUrl)
             plot = info.selectFirst(".story")?.text()
             tags = info.select(".genres a").map { it.text() }
             year = row("تاريخ الانتاج")?.take(4)?.toIntOrNull()

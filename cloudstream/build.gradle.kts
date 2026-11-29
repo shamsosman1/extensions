@@ -44,6 +44,8 @@ subprojects {
 
     android {
         namespace = "com.lagradost"
+        // Helpers shared by several plugins (e.g. CfWeb for Cloudflare sites), compiled into each one.
+        sourceSets.getByName("main").java.srcDir(rootProject.file("common"))
         defaultConfig {
             minSdk = 21
             compileSdkVersion(35)

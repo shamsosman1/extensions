@@ -1,4 +1,4 @@
-package com.animeblkom
+package common
 
 import android.annotation.SuppressLint
 import android.app.AlertDialog
@@ -18,14 +18,14 @@ import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeout
 
 /**
- * Loads animeblkom.com pages past its Cloudflare managed challenge.
+ * Loads pages of a site behind a Cloudflare managed challenge (shared by every plugin that needs it).
  *
  * Requests use the phone's real WebView User-Agent plus the WebView's cookies. When Cloudflare
  * answers with its challenge, the site is shown in a visible dialog so the user passes the check
  * themselves (nothing is clicked for them); then the request is retried with the new cookie.
  * The cookie only works with the User-Agent that earned it, hence the shared UA. (Tested in Aniyomi.)
  */
-object BlkomWeb {
+object CfWeb {
     private const val CHALLENGE = "Just a moment"
     private val lock = Mutex()
 
@@ -44,12 +44,12 @@ object BlkomWeb {
             if (res.code != 403 && CHALLENGE !in res.text) return res.text
             clear(home)
         }
-        throw Exception("AnimeBlkom: Cloudflare check not passed")
+        throw Exception("$home: Cloudflare check not passed")
     }
 
     @SuppressLint("SetJavaScriptEnabled")
     private suspend fun clear(home: String) {
-        val activity = CommonActivity.activity ?: throw Exception("AnimeBlkom: no screen to show the Cloudflare check")
+        val activity = CommonActivity.activity ?: throw Exception("$home: no screen to show the Cloudflare check")
         val (view, dialog) = withContext(Dispatchers.Main) {
             val view = WebView(activity).apply {
                 settings.javaScriptEnabled = true
@@ -63,7 +63,7 @@ object BlkomWeb {
                 loadUrl(home)
             }
             val dialog = AlertDialog.Builder(activity)
-                .setTitle("AnimeBlkom: تحقق Cloudflare")
+                .setTitle("تحقق Cloudflare: " + java.net.URI(home).host)
                 .setMessage("أكمل التحقق إن ظهر، وستُغلق النافذة تلقائياً")
                 .setView(view)
                 .setCancelable(true)
@@ -75,7 +75,7 @@ object BlkomWeb {
             withTimeout(120_000) {
                 while (true) {
                     delay(700)
-                    if (!dialog.isShowing) throw Exception("AnimeBlkom: Cloudflare check cancelled")
+                    if (!dialog.isShowing) throw Exception("$home: Cloudflare check cancelled")
                     val state = withContext(Dispatchers.Main) {
                         CompletableDeferred<String>().also { d ->
                             view.evaluateJavascript("document.readyState+'|'+document.title") { d.complete(it ?: "") }
