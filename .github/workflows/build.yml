@@ -1,0 +1,72 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Aniyomi needs one fixed signing key, or app updates break. Without it only CloudStream is published.
+      HAS_KEY: ${{ secrets.SIGNING_KEY != '' }}
+      ALIAS: ${{ secrets.ALIAS }}
+      KEY_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
+      KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # The wrapper JARs were copied from other repos; check them against Gradle's published checksums.
+      - uses: gradle/actions/wrapper-validation@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Build CloudStream plugins
+        working-directory: cloudstream
+        run: chmod +x gradlew && ./gradlew make makePluginsJson
+
+      - name: Build Aniyomi extensions
+        if: env.HAS_KEY == 'true'
+        working-directory: aniyomi
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          echo "$SIGNING_KEY" | base64 -d > signingkey.jks
+          chmod +x gradlew && ./gradlew assembleRelease
+
+      - name: Collect output
+        run: |
+          mkdir out
+          cp cloudstream/*/build/*.cs3 cloudstream/build/plugins.json out/
+          if [ "$HAS_KEY" = "true" ]; then
+            FP=$(keytool -list -v -keystore aniyomi/signingkey.jks -alias "$ALIAS" -storepass "$KEY_STORE_PASSWORD" \
+              | awk '/SHA256:/{print $2}' | tr -d ':' | tr 'A-F' 'a-f')
+            python3 .github/scripts/make_index.py aniyomi out "$FP"
+          else
+            echo "::warning::SIGNING_KEY secret not set, Aniyomi extensions skipped"
+          fi
+          rm -f aniyomi/signingkey.jks
+
+      # Orphan branch, force-pushed: it only ever holds the latest build.
+      - name: Push builds branch
+        working-directory: out
+        run: |
+          git init -q -b builds
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -q -m "Build ${GITHUB_SHA::7}"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" builds

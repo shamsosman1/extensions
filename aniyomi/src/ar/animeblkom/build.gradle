@@ -1,0 +1,6 @@
+ext {
+    extName = 'AnimeBlkom'
+    extVersionCode = 1
+}
+
+apply from: "$rootDir/common.gradle"

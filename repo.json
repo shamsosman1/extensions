@@ -1,0 +1,8 @@
+{
+  "name": "shamsosman1 extensions",
+  "description": "Arabic anime sources (AnimeBlkom)",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/shamsosman1/extensions/builds/plugins.json"
+  ]
+}

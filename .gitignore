@@ -1,0 +1,16 @@
+.gradle/
+build/
+.kotlin/
+.idea/
+*.iml
+local.properties
+
+# Signing keys come from GitHub Secrets, never from the repo.
+*.jks
+*.keystore
+.secrets/
+
+# Pages saved from the site to write the selectors. They're site content, not ours to publish.
+/*.html
+/*_files/
+/HANDOFF-*.md

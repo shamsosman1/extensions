@@ -1,0 +1,62 @@
+// Shared setup for every extension. Each src/<lang>/<name>/build.gradle sets
+// ext { extName, extVersionCode } and then applies this file.
+apply plugin: 'com.android.application'
+
+def extLib = '17' // aniyomiorg extensions-lib version; the APK versionName is "<extLib>.<extVersionCode>"
+def module = "${project.parent.name}.${project.name}"
+
+android {
+    namespace 'eu.kanade.tachiyomi.animeextension'
+    compileSdk 37
+
+    defaultConfig {
+        minSdk 26
+        targetSdk 37
+        applicationIdSuffix module
+        versionCode extVersionCode
+        versionName "${extLib}.${extVersionCode}"
+        manifestPlaceholders = [appName: "Aniyomi: ${extName}", extLib: extLib]
+    }
+
+    signingConfigs {
+        release {
+            // CI decodes the SIGNING_KEY secret into this file. The key is never committed.
+            storeFile rootProject.file('signingkey.jks')
+            storePassword System.getenv('KEY_STORE_PASSWORD')
+            keyAlias System.getenv('ALIAS')
+            keyPassword System.getenv('KEY_PASSWORD')
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig rootProject.file('signingkey.jks').exists() ? signingConfigs.release : signingConfigs.debug
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    dependenciesInfo {
+        includeInApk false
+    }
+}
+
+base {
+    archivesName = "aniyomi-${module}-v${extLib}.${extVersionCode}"
+}
+
+// Provided by the Aniyomi app at runtime, so compileOnly.
+dependencies {
+    compileOnly 'com.github.aniyomiorg:extensions-lib:v17'
+    compileOnly 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:2.4.10'
+    compileOnly 'com.squareup.okhttp3:okhttp:5.4.0'
+    compileOnly 'org.jsoup:jsoup:1.17.2'
+    compileOnly 'org.jspecify:jspecify:1.0.0' // extensions-lib pulls a newer jsoup whose types carry these annotations
+    compileOnly 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0'
+    compileOnly 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0'
+    compileOnly 'com.github.mihonapp:injekt:91edab2317'
+}
