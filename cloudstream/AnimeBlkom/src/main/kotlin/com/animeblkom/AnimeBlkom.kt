@@ -1,8 +1,8 @@
 package com.animeblkom
 
 import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.network.CloudflareKiller
 import com.lagradost.cloudstream3.utils.*
+import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
 import java.net.URLEncoder
@@ -15,11 +15,11 @@ class AnimeBlkom : MainAPI() {
     override val hasMainPage = true
     override val supportedTypes = setOf(TvType.Anime, TvType.AnimeMovie, TvType.OVA)
 
-    // The site sits behind a Cloudflare managed challenge; this solves it in the app's WebView.
-    private val cf = CloudflareKiller()
-
+    // animeblkom.com is behind a Cloudflare managed challenge, so its pages go through BlkomWeb.
+    // The video host (bkvideo.site) isn't, so plain HTTP is fine there.
     private suspend fun doc(url: String, referer: String = mainUrl): Document =
-        app.get(url, referer = referer, interceptor = cf).document
+        if ("animeblkom.com" in url) Jsoup.parse(BlkomWeb.get(url, mainUrl), url)
+        else app.get(url, referer = referer).document
 
     private fun typeOf(url: String) = when {
         "/movie/" in url -> TvType.AnimeMovie
