@@ -3,6 +3,7 @@ package com.animeblkom
 import android.annotation.SuppressLint
 import android.app.AlertDialog
 import android.view.ViewGroup
+import android.webkit.CookieManager
 import android.webkit.JavascriptInterface
 import android.webkit.WebView
 import android.webkit.WebViewClient
@@ -31,6 +32,17 @@ object BlkomWeb {
     private var web: WebView? = null
     private val lock = Mutex()
     private val pending = ConcurrentHashMap<String, CompletableDeferred<String?>>()
+    private var userAgent: String? = null
+
+    /**
+     * Cookie + User-Agent of the cleared WebView, for the app's image loader (posters are behind
+     * the same challenge). shortcut: works only if Cloudflare doesn't also bind clearance to the TLS
+     * fingerprint; if posters still fail, they'd have to be fetched through the WebView too.
+     */
+    fun headers(home: String): Map<String, String> {
+        val cookie = CookieManager.getInstance().getCookie(home) ?: return emptyMap()
+        return listOfNotNull("Cookie" to cookie, userAgent?.let { "User-Agent" to it }, "Referer" to home).toMap()
+    }
 
     private object Bridge {
         @JavascriptInterface
@@ -76,6 +88,7 @@ object BlkomWeb {
                 settings.javaScriptEnabled = true
                 settings.domStorageEnabled = true
                 addJavascriptInterface(Bridge, "BlkomBridge")
+                userAgent = settings.userAgentString
                 webViewClient = WebViewClient()
                 layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
                 loadUrl(home)

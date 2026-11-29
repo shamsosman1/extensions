@@ -37,11 +37,20 @@ class AnimeBlkom : MainAPI() {
         ".recent-episode" to "آخر الحلقات المضافة",
     )
 
+    // Both home rows come from the same page; fetch it once per minute, not once per row.
+    private var home: Pair<Long, Document>? = null
+
+    private suspend fun homeDoc(): Document = home?.takeIf { System.currentTimeMillis() - it.first < 60_000 }?.second
+        ?: doc(mainUrl).also { home = System.currentTimeMillis() to it }
+
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
-        val items = doc(mainUrl).select(request.data).mapNotNull { el ->
+        val items = homeDoc().select(request.data).mapNotNull { el ->
             val href = el.selectFirst("a[href*=/watch/]")?.attr("href") ?: return@mapNotNull null
             val title = el.selectFirst(".name")?.text() ?: return@mapNotNull null
-            newAnimeSearchResponse(title, fixUrl(href), TvType.Anime) { posterUrl = el.poster() }
+            newAnimeSearchResponse(title, fixUrl(href), TvType.Anime) {
+                posterUrl = el.poster()
+                posterHeaders = BlkomWeb.headers(mainUrl)
+            }
         }.distinctBy { it.url }
         return newHomePageResponse(request.name, items, hasNext = false)
     }
@@ -50,7 +59,10 @@ class AnimeBlkom : MainAPI() {
         doc("$mainUrl/search?query=${URLEncoder.encode(query, "UTF-8")}").select(".content-inner").mapNotNull { el ->
             val a = el.selectFirst(".name a") ?: return@mapNotNull null
             val href = fixUrl(a.attr("href"))
-            newAnimeSearchResponse(a.text(), href, typeOf(href)) { posterUrl = el.poster() }
+            newAnimeSearchResponse(a.text(), href, typeOf(href)) {
+                posterUrl = el.poster()
+                posterHeaders = BlkomWeb.headers(mainUrl)
+            }
         }
 
     override suspend fun load(url: String): LoadResponse {
@@ -73,6 +85,7 @@ class AnimeBlkom : MainAPI() {
 
         return newAnimeLoadResponse(title, animeUrl, typeOf(animeUrl)) {
             posterUrl = info.selectFirst(".poster")?.poster()
+            posterHeaders = BlkomWeb.headers(mainUrl)
             plot = info.selectFirst(".story")?.text()
             tags = info.select(".genres a").map { it.text() }
             year = row("تاريخ الانتاج")?.take(4)?.toIntOrNull()
