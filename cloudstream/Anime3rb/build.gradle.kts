@@ -1,4 +1,4 @@
-version = 1
+version = 2
 
 cloudstream {
     description = "أنمي عرب (Anime3rb): أنمي مترجم بجودة حتى 1080p. سجّل الدخول من نافذة التحقق لجودة Premium."

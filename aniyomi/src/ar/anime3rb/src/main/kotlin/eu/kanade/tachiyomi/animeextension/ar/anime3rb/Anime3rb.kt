@@ -112,8 +112,9 @@ class Anime3rb : AnimeHttpSource() {
     // The player page lists direct MP4 files: var video_sources = [{"src","type","label","res"}, …]
     override suspend fun getVideoList(hoster: Hoster): List<Video> {
         val page = text(hoster.hosterUrl)
-        val sources = Regex("""var video_sources\s*=\s*(\[.*?]);""", RegexOption.DOT_MATCHES_ALL).find(page)
-            ?.groupValues?.get(1) ?: return emptyList()
+        // The page first declares `var video_sources = [];`, then assigns the real list further down.
+        val sources = Regex("""var video_sources\s*=\s*(\[.*?]);""", RegexOption.DOT_MATCHES_ALL).findAll(page)
+            .map { it.groupValues[1] }.firstOrNull { it.replace(" ", "") != "[]" } ?: return emptyList()
         val headers = headersBuilder().set("Referer", "https://video.vid3rb.com/").build()
         return Json.parseToJsonElement(sources).jsonArray.mapNotNull { el ->
             val o = el.jsonObject

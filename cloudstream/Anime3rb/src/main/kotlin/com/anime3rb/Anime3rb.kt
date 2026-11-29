@@ -101,8 +101,9 @@ class Anime3rb : MainAPI() {
 
         // The player page lists direct MP4 files: var video_sources = [{"src","type","label","res"}, …]
         val page = app.get(player, referer = "$mainUrl/").text
-        val sources = Regex("""var video_sources\s*=\s*(\[.*?]);""", RegexOption.DOT_MATCHES_ALL).find(page)
-            ?.groupValues?.get(1) ?: return false
+        // The page first declares `var video_sources = [];`, then assigns the real list further down.
+        val sources = Regex("""var video_sources\s*=\s*(\[.*?]);""", RegexOption.DOT_MATCHES_ALL).findAll(page)
+            .map { it.groupValues[1] }.firstOrNull { it.replace(" ", "") != "[]" } ?: return false
         val list = runCatching { JSONArray(sources) }.getOrNull() ?: return false
         for (i in 0 until list.length()) {
             val s = list.optJSONObject(i) ?: continue
