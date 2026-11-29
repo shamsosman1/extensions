@@ -1,4 +1,4 @@
-version = 3
+version = 4
 
 cloudstream {
     description = "أنمي بالكوم (AnimeBlkom): أنمي مترجم، أفلام وأوفات."
