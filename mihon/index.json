@@ -1,0 +1,1342 @@
+{
+  "name": "shamsosman1 (Arabic)",
+  "badgeLabel": "AR",
+  "signingKey": "c541807eb438a3f1228eb47198cb9e8e61ea43360878b01b2262d63c05ac9e6c",
+  "contact": {
+    "website": "https://github.com/shamsosman1/extensions"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Alkhariqun",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.alkhariqun",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.alkhariqun-v1.6.0.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.alkhariqun.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.alkhariqun-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7404661068058856786",
+            "name": "Alkhariqun",
+            "language": "ar",
+            "homeUrl": "https://skrolls.alkhariqun.com"
+          }
+        ]
+      },
+      {
+        "name": "Anyone Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.anyonemanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.anyonemanga-v1.6.62.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.anyonemanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.anyonemanga-v1.6.62.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106062",
+        "versionName": "1.6.62",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2056490261402651047",
+            "name": "Anyone Manga",
+            "language": "ar",
+            "homeUrl": "https://anyonemanga.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Bab",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arabhentai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabhentai-v1.6.3.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.arabhentai.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabhentai-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6899943547168982381",
+            "name": "\u0645\u0627\u0646\u062c\u0627 \u0628\u0627\u0628",
+            "language": "ar",
+            "homeUrl": "https://mangabab.com"
+          }
+        ]
+      },
+      {
+        "name": "ArabManhwa",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arabmanhwa",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabmanhwa-v1.6.58.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.arabmanhwa.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabmanhwa-v1.6.58.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106058",
+        "versionName": "1.6.58",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5823096631874106406",
+            "name": "ArabManhwa",
+            "language": "ar",
+            "homeUrl": "https://arabmanhwa.com"
+          }
+        ]
+      },
+      {
+        "name": "Arabs Hentai",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arabshentai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabshentai-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.arabshentai.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabshentai-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3472625749271868375",
+            "name": "\u0647\u0646\u062a\u0627\u064a \u0627\u0644\u0639\u0631\u0628",
+            "language": "ar",
+            "homeUrl": "https://arabshentai.com"
+          }
+        ]
+      },
+      {
+        "name": "Arabtaku",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arabtaku",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabtaku-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.arabtaku.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabtaku-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9180348693074415031",
+            "name": "Arabtaku",
+            "language": "ar",
+            "homeUrl": "https://arabtaku.com"
+          }
+        ]
+      },
+      {
+        "name": "Arab Toons",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arabtoons",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabtoons-v1.6.58.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.arabtoons.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arabtoons-v1.6.58.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106058",
+        "versionName": "1.6.58",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2424761902286195560",
+            "name": "\u0639\u0631\u0628 \u062a\u0648\u0646\u0632",
+            "language": "ar",
+            "homeUrl": "https://arabtoons.net"
+          }
+        ]
+      },
+      {
+        "name": "ArbxComix",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arbxcomix",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arbxcomix-v1.6.61.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.arbxcomix.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arbxcomix-v1.6.61.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106061",
+        "versionName": "1.6.61",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6405758918736185117",
+            "name": "ArbxComix",
+            "language": "ar",
+            "homeUrl": "https://arbxcomix.com"
+          }
+        ]
+      },
+      {
+        "name": "Area Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.areamanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.areamanga-v1.6.5.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.areamanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.areamanga-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8112280317896333809",
+            "name": "\u0623\u0631\u064a\u0627 \u0645\u0627\u0646\u062c\u0627",
+            "language": "ar",
+            "homeUrl": "https://ar.kenmanga.com"
+          }
+        ]
+      },
+      {
+        "name": "AR Hentai",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arhentai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arhentai-v1.6.61.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.arhentai.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.arhentai-v1.6.61.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106061",
+        "versionName": "1.6.61",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7652862112029693411",
+            "name": "\u0622\u0631 \u0647\u0646\u062a\u0627\u064a",
+            "language": "ar",
+            "homeUrl": "https://arhentai.net"
+          }
+        ]
+      },
+      {
+        "name": "AriaToon",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.ariatoon",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.ariatoon-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.ariatoon.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.ariatoon-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8156789703798131884",
+            "name": "AriaToon",
+            "language": "ar",
+            "homeUrl": "https://ariatoon.com"
+          }
+        ]
+      },
+      {
+        "name": "Azora",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.azora",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.azora-v1.6.75.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.azora.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.azora-v1.6.75.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106075",
+        "versionName": "1.6.75",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2482399499047903203",
+            "name": "Azora",
+            "language": "ar",
+            "homeUrl": "https://azorafly.com"
+          }
+        ]
+      },
+      {
+        "name": "ComicsGate",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.comicsgate",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.comicsgate-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.comicsgate.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.comicsgate-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8305275160230214656",
+            "name": "ComicsGate",
+            "language": "ar",
+            "homeUrl": "https://www.comicsgate.net"
+          }
+        ]
+      },
+      {
+        "name": "Comic Verse",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.comicverse",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.comicverse-v1.6.23.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.comicverse.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.comicverse-v1.6.23.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7487319247633385575",
+            "name": "Comic Verse",
+            "language": "ar",
+            "homeUrl": "https://arcomixverse.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Despair Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.despairmanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.despairmanga-v1.6.3.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.despairmanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.despairmanga-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "886527590434722171",
+            "name": "Despair Manga",
+            "language": "ar",
+            "homeUrl": "https://despair-world.com"
+          }
+        ]
+      },
+      {
+        "name": "Detective Conan Ar",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.detectiveconanar",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.detectiveconanar-v1.6.64.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.detectiveconanar.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.detectiveconanar-v1.6.64.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106064",
+        "versionName": "1.6.64",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5702082694566979718",
+            "name": "\u0634\u0628\u0643\u0629 \u0643\u0648\u0646\u0627\u0646 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+            "language": "ar",
+            "homeUrl": "https://manga.detectiveconanar.com"
+          }
+        ]
+      },
+      {
+        "name": "Dilar",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.dilar",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.dilar-v1.6.22.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.dilar.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.dilar-v1.6.22.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106022",
+        "versionName": "1.6.22",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7634600808243438399",
+            "name": "Dilar",
+            "language": "ar",
+            "homeUrl": "https://dilar.tube"
+          }
+        ]
+      },
+      {
+        "name": "Duskoryvile",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.duskoryvile",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.duskoryvile-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.duskoryvile.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.duskoryvile-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4544396460505163576",
+            "name": "Duskoryvile",
+            "language": "ar",
+            "homeUrl": "https://duskoryvile.com"
+          }
+        ]
+      },
+      {
+        "name": "Empire Webtoon",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.empirewebtoon",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.empirewebtoon-v1.6.67.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.empirewebtoon.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.empirewebtoon-v1.6.67.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106067",
+        "versionName": "1.6.67",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2655166136445570124",
+            "name": "Empire Webtoon",
+            "language": "ar",
+            "homeUrl": "https://webtoonempire-bl.com"
+          }
+        ]
+      },
+      {
+        "name": "EShadow",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.eshadow",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.eshadow-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.eshadow.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.eshadow-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8617573161604126293",
+            "name": "EShadow",
+            "language": "ar",
+            "homeUrl": "https://eshadow.net"
+          }
+        ]
+      },
+      {
+        "name": "Goon Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.goonscans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.goonscans-v1.6.4.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.goonscans.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.goonscans-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2899371341317171497",
+            "name": "Goon Scans",
+            "language": "ar",
+            "homeUrl": "https://goonscans.org"
+          }
+        ]
+      },
+      {
+        "name": "Hentai Lek",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.hentailek",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.hentailek-v1.6.3.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.hentailek.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.hentailek-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1258840903039841012",
+            "name": "\u0647\u0646\u062a\u0627\u064a \u0644\u064a\u0643",
+            "language": "ar",
+            "homeUrl": "https://hentailek.com"
+          }
+        ]
+      },
+      {
+        "name": "Hentai Slayer",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.hentaislayer",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.hentaislayer-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.hentaislayer.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.hentaislayer-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1383489648660567366",
+            "name": "\u0647\u0646\u062a\u0627\u064a \u0633\u0644\u0627\u064a\u0631",
+            "language": "ar",
+            "homeUrl": "https://hentaislayer.net"
+          }
+        ]
+      },
+      {
+        "name": "Hijala",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.hijala",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.hijala-v1.6.6.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.hijala.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.hijala-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "917436262447415426",
+            "name": "Hijala",
+            "language": "ar",
+            "homeUrl": "https://hijala.com"
+          }
+        ]
+      },
+      {
+        "name": "HizoManga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.hizomanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.hizomanga-v1.6.62.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.hizomanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.hizomanga-v1.6.62.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106062",
+        "versionName": "1.6.62",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4177563748162518441",
+            "name": "Hizo Manga",
+            "language": "ar",
+            "homeUrl": "https://hizomanga.net"
+          }
+        ]
+      },
+      {
+        "name": "Kawii Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.kawiimanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.kawiimanga-v1.6.5.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.kawiimanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.kawiimanga-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5037404094705788694",
+            "name": "Kawii Manga",
+            "language": "ar",
+            "homeUrl": "https://kawaiimanga.org"
+          }
+        ]
+      },
+      {
+        "name": "Lava Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.lavascans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.lavascans-v1.6.3.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.lavascans.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.lavascans-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3209001028102012989",
+            "name": "Lava Scans",
+            "language": "ar",
+            "homeUrl": "https://lavascans.com"
+          }
+        ]
+      },
+      {
+        "name": "Loner Translations",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.lonertranslations",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.lonertranslations-v1.6.19.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.lonertranslations.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.lonertranslations-v1.6.19.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "323105186892383931",
+            "name": "Loner Translations",
+            "language": "ar",
+            "homeUrl": "https://loner-tl.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "3asq",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.manga3asq",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.manga3asq-v1.6.66.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.manga3asq.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.manga3asq-v1.6.66.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1073624495230267708",
+            "name": "\u0645\u0627\u0646\u062c\u0627 \u0627\u0644\u0639\u0627\u0634\u0642",
+            "language": "ar",
+            "homeUrl": "https://3asq.online"
+          }
+        ]
+      },
+      {
+        "name": "Manga Ai Land",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangaailand",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaailand-v1.6.19.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangaailand.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaailand-v1.6.19.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7109397520501699498",
+            "name": "Manga Ai Land",
+            "language": "ar",
+            "homeUrl": "https://manga-ai-land.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaAR",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangaar",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaar-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangaar.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaar-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "262751737011215494",
+            "name": "\u0645\u0627\u0646\u063a\u0627 \u0639\u0631\u0628\u064a",
+            "language": "ar",
+            "homeUrl": "https://mangaar.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaCloud",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangacloud",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangacloud-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangacloud.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangacloud-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1630897072449336068",
+            "name": "MangaCloud",
+            "language": "ar",
+            "homeUrl": "https://mangacloud.online"
+          }
+        ]
+      },
+      {
+        "name": "MangaDar",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangadar",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangadar-v1.6.3.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangadar.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangadar-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3975276517041363504",
+            "name": "MangaDar",
+            "language": "ar",
+            "homeUrl": "https://mangadar.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaHub",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangahub",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangahub-v1.6.61.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangahub.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangahub-v1.6.61.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106061",
+        "versionName": "1.6.61",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1214953877894211809",
+            "name": "MangaHub",
+            "language": "ar",
+            "homeUrl": "https://mangaxhentai.com"
+          }
+        ]
+      },
+      {
+        "name": "Mangalek",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangalek",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangalek-v1.6.75.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangalek.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangalek-v1.6.75.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106075",
+        "versionName": "1.6.75",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "918460697583900080",
+            "name": "\u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0643",
+            "language": "ar",
+            "homeUrl": "https://mangalik.net",
+            "mirrorUrls": [
+              "https://mangalik.net",
+              "https://lekmanga.online",
+              "https://like-manga.net",
+              "https://lekmanga.site",
+              "https://manga-leko.site"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mangalink",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangalink",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangalink-v1.6.66.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangalink.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangalink-v1.6.66.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3568795724496898351",
+            "name": "\u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0646\u0643",
+            "language": "ar",
+            "homeUrl": "https://link-manga.net"
+          }
+        ]
+      },
+      {
+        "name": "MangaLionz",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangalionz",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangalionz-v1.6.66.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangalionz.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangalionz-v1.6.66.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2589550143244611118",
+            "name": "MangaLionz",
+            "language": "ar",
+            "homeUrl": "https://manga-lionz.org"
+          }
+        ]
+      },
+      {
+        "name": "Manga Origin",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangaorigin",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaorigin-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangaorigin.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaorigin-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4359631801518093704",
+            "name": "Manga Origin",
+            "language": "ar",
+            "homeUrl": "https://teammangaorigin.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaRabi",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangarabi",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangarabi-v1.6.4.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangarabi.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangarabi-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3769621183183611390",
+            "name": "MangaRabi",
+            "language": "ar",
+            "homeUrl": "https://mangarabi.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaSpark",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangaspark",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaspark-v1.6.69.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangaspark.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaspark-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2436176998646301840",
+            "name": "MangaSpark",
+            "language": "ar",
+            "homeUrl": "https://sparkmanga.net"
+          }
+        ]
+      },
+      {
+        "name": "Manga Starz",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangastarz",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangastarz-v1.6.72.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangastarz.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangastarz-v1.6.72.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106072",
+        "versionName": "1.6.72",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6058166507489091982",
+            "name": "Manga Starz",
+            "language": "ar",
+            "homeUrl": "https://starzmanga.net"
+          }
+        ]
+      },
+      {
+        "name": "MangaSwat",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangaswat",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaswat-v1.6.64.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangaswat.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangaswat-v1.6.64.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106064",
+        "versionName": "1.6.64",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7657007209499352344",
+            "name": "MangaSwat",
+            "language": "ar",
+            "homeUrl": "https://meshmanga.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Tales",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangatales",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatales-v1.6.5.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangatales.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatales-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5218550345649535189",
+            "name": "Manga Tales",
+            "language": "ar",
+            "homeUrl": "https://www.mangatales.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaTek",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangatek",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatek-v1.6.14.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangatek.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatek-v1.6.14.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1011491016492324749",
+            "name": "MangaTek",
+            "language": "ar",
+            "homeUrl": "https://mangatek.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaTik",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangatik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatik-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangatik.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatik-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7080835850401649994",
+            "name": "MangaTik",
+            "language": "ar",
+            "homeUrl": "https://mangatik.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaTime",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangatime",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatime-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangatime.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatime-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "215553151312092548",
+            "name": "MangaTime",
+            "language": "ar",
+            "homeUrl": "https://mangatime.org"
+          }
+        ]
+      },
+      {
+        "name": "MangaTuk",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangatuk",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatuk-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.mangatuk.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.mangatuk-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6924751245735287034",
+            "name": "MangaTuk",
+            "language": "ar",
+            "homeUrl": "https://mangatuk.com"
+          }
+        ]
+      },
+      {
+        "name": "Manhatok",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.manhatok",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.manhatok-v1.6.20.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.manhatok.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.manhatok-v1.6.20.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "743599002989616408",
+            "name": "Manhatok",
+            "language": "ar",
+            "homeUrl": "https://manhatok.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Murim",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.murim",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.murim-v1.6.21.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.murim.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.murim-v1.6.21.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4966914277555229831",
+            "name": "Murim",
+            "language": "ar",
+            "homeUrl": "https://murim-manga.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Niji Translations",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.nijitranslations",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.nijitranslations-v1.6.61.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.nijitranslations.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.nijitranslations-v1.6.61.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106061",
+        "versionName": "1.6.61",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2102294221965772686",
+            "name": "Niji Translations",
+            "language": "ar",
+            "homeUrl": "https://niji-translations.com"
+          }
+        ]
+      },
+      {
+        "name": "Oduto",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.oduto",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.oduto-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.oduto.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.oduto-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1862668423724227387",
+            "name": "Oduto",
+            "language": "ar",
+            "homeUrl": "https://nb19u.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Onma",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.onma",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.onma-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.onma.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.onma-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "335499577904379512",
+            "name": "\u0645\u0627\u0646\u062c\u0627 \u0627\u0648\u0646 \u0644\u0627\u064a\u0646",
+            "language": "ar",
+            "homeUrl": "https://www.onma.me"
+          }
+        ]
+      },
+      {
+        "name": "Paradise BL",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.paradisebl",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.paradisebl-v1.6.62.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.paradisebl.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.paradisebl-v1.6.62.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106062",
+        "versionName": "1.6.62",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4957859168133378262",
+            "name": "Paradise BL",
+            "language": "ar",
+            "homeUrl": "https://paradise-bl.com"
+          }
+        ]
+      },
+      {
+        "name": "Peach BL",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.peachbl",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.peachbl-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.peachbl.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.peachbl-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1091157818486681267",
+            "name": "Peach BL",
+            "language": "ar",
+            "homeUrl": "https://peach-bl.com"
+          }
+        ]
+      },
+      {
+        "name": "ProComic",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.procomic",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.procomic-v1.6.11.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.procomic.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.procomic-v1.6.11.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8891921907305143070",
+            "name": "ProComic",
+            "language": "ar",
+            "homeUrl": "https://procomic.pro"
+          }
+        ]
+      },
+      {
+        "name": "REUO MANGA",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.reuomanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.reuomanga-v1.6.19.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.reuomanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.reuomanga-v1.6.19.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1743225368606160379",
+            "name": "REUO MANGA",
+            "language": "ar",
+            "homeUrl": "https://mgadoji.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Rocks Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.rocksmanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.rocksmanga-v1.6.61.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.rocksmanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.rocksmanga-v1.6.61.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106061",
+        "versionName": "1.6.61",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3301038340499911137",
+            "name": "Rocks Manga",
+            "language": "ar",
+            "homeUrl": "https://rocksmanga.com"
+          }
+        ]
+      },
+      {
+        "name": "StellarSaber",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.stellarsaber",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.stellarsaber-v1.6.35.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.stellarsaber.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.stellarsaber-v1.6.35.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106035",
+        "versionName": "1.6.35",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2142158598125421915",
+            "name": "StellarSaber",
+            "language": "ar",
+            "homeUrl": "https://stellarsaber.pro"
+          }
+        ]
+      },
+      {
+        "name": "Team X",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.teamx",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.teamx-v1.6.35.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.teamx.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.teamx-v1.6.35.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106035",
+        "versionName": "1.6.35",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4110737012647435874",
+            "name": "Team X",
+            "language": "ar",
+            "homeUrl": "https://olympustaff.com"
+          }
+        ]
+      },
+      {
+        "name": "XSano Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.xsanomanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.xsanomanga-v1.6.19.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.xsanomanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.xsanomanga-v1.6.19.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6170348197605244575",
+            "name": "XSano Manga",
+            "language": "ar",
+            "homeUrl": "https://www.xsano-manga.com"
+          }
+        ]
+      },
+      {
+        "name": "Yokai",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.yokai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.yokai-v1.6.21.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.yokai.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.yokai-v1.6.21.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4337506350787725909",
+            "name": "Yokai",
+            "language": "ar",
+            "homeUrl": "https://yokai-team.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Yona Bar",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.yonabar",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.yonabar-v1.6.62.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.yonabar.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.yonabar-v1.6.62.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106062",
+        "versionName": "1.6.62",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8019959770180418614",
+            "name": "Yona Bar",
+            "language": "ar",
+            "homeUrl": "https://yonaber.com"
+          }
+        ]
+      },
+      {
+        "name": "Yuri Moon Sub",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.yurimoonsub",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.yurimoonsub-v1.6.21.apk",
+          "iconUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/icon/eu.kanade.tachiyomi.extension.ar.yurimoonsub.png",
+          "jarUrl": "https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/apk/tachiyomi-ar.yurimoonsub-v1.6.21.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7833471811016150678",
+            "name": "Yuri Moon Sub",
+            "language": "ar",
+            "homeUrl": "https://yurimoonsub.blogspot.com"
+          }
+        ]
+      }
+    ]
+  }
+}
