@@ -36,3 +36,9 @@ class ChapterDto(
     @SerialName("is_premium") val premium: Boolean = false,
     @SerialName("is_placeholder") val placeholder: Boolean = false,
 )
+
+@Serializable
+class PageDto(val page: Int, val url: String)
+
+@Serializable
+class AccessDto(val pages: List<PageDto>)

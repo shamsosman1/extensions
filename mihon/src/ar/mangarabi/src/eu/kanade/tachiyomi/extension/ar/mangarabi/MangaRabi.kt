@@ -10,8 +10,10 @@ import keiyoushi.network.Fetch
 import keiyoushi.network.get
 import keiyoushi.source.KeiSource
 import keiyoushi.source.SMangaUpdate
+import keiyoushi.utils.asJsoup
+import keiyoushi.utils.extractNextJs
 import keiyoushi.utils.parseAs
-import okhttp3.Headers
+import kotlinx.serialization.json.JsonObject
 import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import java.time.OffsetDateTime
@@ -84,20 +86,13 @@ abstract class MangaRabi : KeiSource() {
         return SMangaUpdate(details, list)
     }
 
-    // The reader page is server-rendered with signed reader-cdn links, one per page (plus preload repeats).
+    // The reader's page list (initialAccess.pages: {page, url} with signed reader-cdn links) is in the Next.js flight data,
+    // whose chunks can split a URL anywhere: extractNextJs joins them before parsing.
     override suspend fun getPageList(chapter: SChapter): List<Page> {
-        val html = client.get(getChapterUrl(chapter), Fetch.DOCUMENT).use { it.body.string() }
-        return PAGE_REGEX.findAll(html).map { it.value.replace("\u0026", "&").replace("&amp;", "&") }
-            .distinctBy { it.substringBefore('?') }
-            .mapIndexed { i, url -> Page(i, imageUrl = url) }.toList()
-    }
-
-    // Mihon showed HTTP 403 for these images with browser-style image headers; plain requests get 200.
-    override val imageFetch get() = Fetch.NONE
-
-    override fun Headers.Builder.configureHeaders() = set("Referer", "$baseUrl/")
-
-    companion object {
-        private val PAGE_REGEX = Regex("""https://reader-cdn\.mangarabi\.com/reader/[^"'\\s]+""")
+        val document = client.get(getChapterUrl(chapter), Fetch.DOCUMENT).asJsoup()
+        val access = document.extractNextJs<AccessDto> {
+            it is JsonObject && "pages" in it && "expires_at" in it
+        } ?: throw Exception("No pages found")
+        return access.pages.sortedBy { it.page }.mapIndexed { i, p -> Page(i, imageUrl = p.url) }
     }
 }
