@@ -11,6 +11,7 @@ import keiyoushi.network.get
 import keiyoushi.source.KeiSource
 import keiyoushi.source.SMangaUpdate
 import keiyoushi.utils.parseAs
+import okhttp3.Headers
 import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import java.time.OffsetDateTime
@@ -90,6 +91,11 @@ abstract class MangaRabi : KeiSource() {
             .distinctBy { it.substringBefore('?') }
             .mapIndexed { i, url -> Page(i, imageUrl = url) }.toList()
     }
+
+    // Mihon showed HTTP 403 for these images with browser-style image headers; plain requests get 200.
+    override val imageFetch get() = Fetch.NONE
+
+    override fun Headers.Builder.configureHeaders() = set("Referer", "$baseUrl/")
 
     companion object {
         private val PAGE_REGEX = Regex("""https://reader-cdn\.mangarabi\.com/reader/[^"'\\s]+""")
