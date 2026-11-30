@@ -28,10 +28,13 @@ jobs:
       - uses: gradle/actions/wrapper-validation@v5
 
       # ubuntu-latest already ships the Android SDK (ANDROID_HOME); AGP fetches missing platforms itself.
+      # Two JDKs: 25 for mihon/ (exported as JAVA_HOME_25_X64), 17 (last, the default) for the rest.
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: |
+            25
+            17
 
       - name: Build CloudStream plugins
         working-directory: cloudstream
@@ -46,6 +49,18 @@ jobs:
           echo "$SIGNING_KEY" | base64 -d > signingkey.jks
           chmod +x gradlew && ./gradlew assembleRelease
 
+      # keiyoushi's build (copied into mihon/) needs JDK 25.
+      - name: Build Mihon extensions
+        if: env.HAS_KEY == 'true'
+        working-directory: mihon
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          echo "$SIGNING_KEY" | base64 -d > signingkey.jks
+          export JAVA_HOME=$JAVA_HOME_25_X64
+          [ -n "$JAVA_HOME" ] || { echo "::error::JDK 25 not on runner"; exit 1; }
+          chmod +x gradlew && ./gradlew assembleRelease
+
       - name: Collect output
         run: |
           mkdir out
@@ -54,10 +69,12 @@ jobs:
             FP=$(keytool -list -v -keystore aniyomi/signingkey.jks -alias "$ALIAS" -storepass "$KEY_STORE_PASSWORD" \
               | awk '/SHA256:/{print $2}' | tr -d ':' | tr 'A-F' 'a-f')
             python3 .github/scripts/make_index.py aniyomi out "$FP"
+            pip install -q protobuf
+            python3 mihon/scripts/make_index.py mihon out/mihon "$FP"
           else
             echo "::warning::SIGNING_KEY secret not set, Aniyomi extensions skipped"
           fi
-          rm -f aniyomi/signingkey.jks
+          rm -f aniyomi/signingkey.jks mihon/signingkey.jks
 
       # Orphan branch, force-pushed: it only ever holds the latest build.
       - name: Push builds branch
