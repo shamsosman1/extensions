@@ -8,6 +8,7 @@ Video sources for CloudStream / Cloud3 and Aniyomi. First source: [AnimeBlkom](h
 |---|---|
 | CloudStream, Cloud3 | `https://raw.githubusercontent.com/shamsosman1/extensions/main/repo.json` |
 | Aniyomi (Settings → Browse → Extension repos) | `https://raw.githubusercontent.com/shamsosman1/extensions/builds/index.min.json` |
+| Mihon 0.20.1+ (Arabic manga, see `mihon/README.md`) | `https://raw.githubusercontent.com/shamsosman1/extensions/builds/mihon/index.min.json` |
 
 The repo must be public for these URLs to work.
 

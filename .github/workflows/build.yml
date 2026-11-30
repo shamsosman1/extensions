@@ -69,7 +69,7 @@ jobs:
             FP=$(keytool -list -v -keystore aniyomi/signingkey.jks -alias "$ALIAS" -storepass "$KEY_STORE_PASSWORD" \
               | awk '/SHA256:/{print $2}' | tr -d ':' | tr 'A-F' 'a-f')
             python3 .github/scripts/make_index.py aniyomi out "$FP"
-            pip install -q protobuf
+            python3 -m pip install -q --user --upgrade protobuf
             python3 mihon/scripts/make_index.py mihon out/mihon "$FP"
           else
             echo "::warning::SIGNING_KEY secret not set, Aniyomi extensions skipped"
